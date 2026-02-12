@@ -1,0 +1,16 @@
+{
+  "rewrites": [
+    { "source": "/api/py/:path*", "destination": "/api/index.py" }
+  ],
+  "headers": [
+      {
+          "source": "/(.*)",
+          "headers": [
+              {
+                  "key": "X-Frame-Options",
+                  "value": "DENY"
+              }
+          ]
+      }
+  ]
+}
